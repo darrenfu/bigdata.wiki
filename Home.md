@@ -20,3 +20,6 @@ Commonly used flume sinks:
 ** Solr
 ** ElasticSearch
 ** And lots more
+
+* Kafka Eco System  
+https://cwiki.apache.org/confluence/display/KAFKA/Ecosystem
